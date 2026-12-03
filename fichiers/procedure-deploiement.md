@@ -14,7 +14,7 @@
    git commit -m "Ajout"
 4. Créer sur GitHub un dépôt nommé `Atelier4-bizerte-voyages`.
 5. Relier le projet local au dépôt GitHub.
-   git remote add origin https://github.com/UTILISATEUR/Atelier4-bizerte-voyages.git
+   git remote add origin https://github.com/jihed7050/bizerte-voyages.git
 6. Envoyer le projet sur GitHub :
    git branch -M main
    git push -u origin main
