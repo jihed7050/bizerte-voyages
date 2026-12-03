@@ -1,0 +1,9 @@
+.hero {
+  background:
+    linear-gradient(rgba(43, 33, 34, .65), rgba(43, 33, 24, .65)),
+    url("images/galerie-6.jpg") center / cover no-repeat;
+}
+
+html {
+  scroll-padding-top: 4.5rem;
+}
